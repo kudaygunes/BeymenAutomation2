@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="147.462" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Beymen Alışveriş Senaryosu" name="Ürün arama ve sepete ekleme" time="147.393">
+<system-out><![CDATA[
+Diyelim ki kullanıcı www.beymen.com sitesine gider..........................passed
+O zaman ana sayfanın açıldığı doğrulanır....................................passed
+Ve arama kutucuğuna tıklanır................................................passed
+Ve arama kutucuğuna Excel'den "1" sutun "1" satırdaki kelime girilir........passed
+Ve arama kutucuğundaki metin silinir........................................passed
+Ve arama kutucuğuna Excel'den "2" sutun "1" satırdaki kelime girilir........passed
+Ve klavyeden Enter tuşuna basılır...........................................passed
+Ve sergilenen ürünlerden rastgele bir ürün seçilir..........................passed
+Ve seçilen ürünün bilgileri dosyaya yazılır.................................passed
+Ve ürünün bedeni seçilir....................................................passed
+Ve ürün sepete eklenir......................................................passed
+O zaman ürün sayfasındaki fiyat ile sepetteki fiyat karşılaştırılır.........passed
+Ve ürün adedi 2 yapılır.....................................................passed
+O zaman ürün adedinin 2 olduğu doğrulanır...................................passed
+Ve ürün sepetten silinir....................................................passed
+O zaman sepetin boş olduğu doğrulanır.......................................passed
+]]></system-out>
+</testcase>
+</testsuite>
