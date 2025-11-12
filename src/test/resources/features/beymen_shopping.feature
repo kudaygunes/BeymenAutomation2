@@ -5,10 +5,11 @@
   Senaryo: Ürün arama ve sepete ekleme
     Diyelim ki kullanıcı www.beymen.com sitesine gider
     O zaman ana sayfanın açıldığı doğrulanır
+    Ve popuplar kapatılır
     Ve arama kutucuğuna tıklanır
     Ve arama kutucuğuna Excel'den "1" sutun "1" satırdaki kelime girilir
     Ve arama kutucuğundaki metin silinir
-    Ve arama kutucuğuna Excel'den "2" sutun "1" satırdaki kelime girilir
+    Ve bu sefer arama kutucuğuna Excel'den "2" sutun "1" satırdaki kelime girilir
     Ve klavyeden Enter tuşuna basılır
     Ve sergilenen ürünlerden rastgele bir ürün seçilir
     Ve seçilen ürünün bilgileri dosyaya yazılır

@@ -1,80 +1,63 @@
-2025-11-11 22:31:12.453 [main] INFO  stepdefinitions.BeymenSteps - ======================================================================
-2025-11-11 22:31:12.454 [main] INFO  stepdefinitions.BeymenSteps - Test senaryosu başlıyor...
-2025-11-11 22:31:12.455 [main] INFO  stepdefinitions.BeymenSteps - ======================================================================
-2025-11-11 22:31:12.455 [main] INFO  utils.Driver - WebDriver başlatılıyor...
-2025-11-11 22:31:13.264 [main] INFO  utils.Driver - WebDriver başarıyla başlatıldı
-2025-11-11 22:31:13.276 [main] INFO  base.BasePage - Ana sayfaya gidiliyor: https://www.beymen.com/
-2025-11-11 22:31:15.013 [main] INFO  base.BasePage - Ana sayfa kontrol ediliyor...
-2025-11-11 22:31:35.056 [main] WARN  base.BasePage - Element bulunamadı veya görünür değil
-2025-11-11 22:31:35.056 [main] INFO  stepdefinitions.BeymenSteps - Ana sayfa başarıyla açıldı
-2025-11-11 22:31:35.120 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> id: onetrust-reject-all-handler]
-2025-11-11 22:31:35.537 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> id: genderManButton]
-2025-11-11 22:31:35.540 [main] INFO  utils.ExcelReader - Excel dosyasından veri okunuyor: Kolon=1, Satır=1
-2025-11-11 22:31:35.730 [main] INFO  utils.ExcelReader - Okunan değer: şort
-2025-11-11 22:31:35.731 [main] INFO  base.BasePage - Arama kutusuna kelime giriliyor: şort
-2025-11-11 22:31:37.751 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> id: o-searchSuggestion__input]
-2025-11-11 22:31:37.811 [main] INFO  base.BasePage - Text girildi: şort
-2025-11-11 22:31:38.812 [main] INFO  base.BasePage - Arama kutusu temizleniyor...
-2025-11-11 22:31:38.848 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> id: o-searchSuggestion__input]
-2025-11-11 22:31:39.868 [main] INFO  utils.ExcelReader - Excel dosyasından veri okunuyor: Kolon=2, Satır=1
-2025-11-11 22:31:39.876 [main] INFO  utils.ExcelReader - Okunan değer: gömlek
-2025-11-11 22:31:39.877 [main] INFO  base.BasePage - Arama kutusuna kelime giriliyor: gömlek
-2025-11-11 22:31:39.910 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> id: o-searchSuggestion__input]
-2025-11-11 22:31:39.944 [main] INFO  base.BasePage - Text girildi: gömlek
-2025-11-11 22:31:40.946 [main] INFO  base.BasePage - Enter tuşuna basılıyor...
-2025-11-11 22:31:44.457 [main] INFO  base.BasePage - Rastgele ürün seçiliyor...
-2025-11-11 22:31:44.472 [main] INFO  base.BasePage - Toplam 1 ürün bulundu
-2025-11-11 22:31:44.476 [main] INFO  base.BasePage - Seçilen ürün indexi: 0
-2025-11-11 22:31:44.485 [main] INFO  base.BasePage - Elemente kaydırıldı
-2025-11-11 22:31:46.556 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> xpath: (//div[@class='m-productImageList__item'])[2]]
-2025-11-11 22:31:46.556 [main] INFO  base.BasePage - Rastgele ürün seçildi ve tıklandı
-2025-11-11 22:32:08.580 [main] INFO  base.BasePage - Çerez bildirimi bulunamadı veya zaten kabul edilmiş
-2025-11-11 22:32:08.580 [main] INFO  base.BasePage - Ürün adı alınıyor...
-2025-11-11 22:32:08.593 [main] INFO  base.BasePage - Text alındı: Siyah Kadife Dış Gömlek
-2025-11-11 22:32:08.593 [main] INFO  base.BasePage - Ürün fiyatı alınıyor...
-2025-11-11 22:32:08.602 [main] INFO  base.BasePage - Text alındı: 58.950 TL
-2025-11-11 22:32:08.602 [main] INFO  utils.FileWriter - Ürün bilgileri dosyaya yazılıyor...
-2025-11-11 22:32:08.603 [main] INFO  utils.FileWriter - Ürün bilgileri başarıyla yazıldı: test-output\product_info.txt
-2025-11-11 22:32:08.603 [main] INFO  utils.FileWriter - Ürün: Siyah Kadife Dış Gömlek - Fiyat: 58.950 TL
-2025-11-11 22:32:08.651 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> xpath: //span[normalize-space()='L']]
-2025-11-11 22:32:08.652 [main] INFO  base.BasePage - Ürün sepete ekleniyor...
-2025-11-11 22:32:28.680 [main] WARN  base.BasePage - Beden seçimi atlandı: no such element: Unable to locate element: {"method":"xpath","selector":"//select[@id='quantitySelect0-key-0']"}
-  (Session info: chrome=142.0.7444.135)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: '4.15.0', revision: '1d14b5521b'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [d489af237f741577acd614b8078c3f84, findElement {using=xpath, value=//select[@id='quantitySelect0-key-0']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.61 (9884f628acbc..., userDataDir: C:\Users\Gunes\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51558}, goog:processID: 89544, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51558/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: d489af237f741577acd614b8078c3f84
-2025-11-11 22:32:28.689 [main] INFO  base.BasePage - Elemente kaydırıldı
-2025-11-11 22:32:29.230 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> id: addBasket]
-2025-11-11 22:32:29.231 [main] INFO  base.BasePage - Sepete ekle butonuna tıklandı
-2025-11-11 22:32:32.231 [main] INFO  base.BasePage - Sepete gidiliyor...
-2025-11-11 22:32:52.765 [main] INFO  base.BasePage - Element tıklandı: Proxy element for: DefaultElementLocator 'By.xpath: //a[@title='Sepetim']'
-2025-11-11 22:32:54.767 [main] INFO  base.BasePage - Sepetteki ürün fiyatı alınıyor...
-2025-11-11 22:32:54.781 [main] INFO  base.BasePage - Text alındı: 58.950,00 TL
-2025-11-11 22:32:54.781 [main] INFO  base.BasePage - Sepetteki fiyat: 58.950,00 TL
-2025-11-11 22:32:54.781 [main] INFO  base.BasePage - Fiyatlar karşılaştırılıyor...
-2025-11-11 22:32:54.781 [main] INFO  base.BasePage - Ürün sayfası fiyatı: 58.950 TL
-2025-11-11 22:32:54.781 [main] INFO  base.BasePage - Sepet fiyatı: 58.950,00 TL
-2025-11-11 22:32:54.781 [main] INFO  base.BasePage - Fiyatlar başarıyla doğrulandı
-2025-11-11 22:32:54.782 [main] INFO  base.BasePage - Ürün adedi artırılıyor...
-2025-11-11 22:32:54.826 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> id: quantitySelect0-key-0]
-2025-11-11 22:32:54.848 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (d489af237f741577acd614b8078c3f84)] -> xpath: //option[@value='2']]
-2025-11-11 22:32:54.848 [main] INFO  base.BasePage - Ürün adedi 2 yapıldı
-2025-11-11 22:32:56.850 [main] INFO  base.BasePage - Ürün adedi doğrulanıyor...
-2025-11-11 22:32:56.883 [main] INFO  base.BasePage - Ürün adedi doğrulandı: 2
-2025-11-11 22:32:56.884 [main] INFO  base.BasePage - Ürün sepetten siliniyor...
-2025-11-11 22:32:56.892 [main] INFO  base.BasePage - Elemente kaydırıldı
-2025-11-11 22:33:17.472 [main] INFO  base.BasePage - Element tıklandı: Proxy element for: DefaultElementLocator 'By.xpath: //span[normalize-space()='Sil']'
-2025-11-11 22:33:17.472 [main] INFO  base.BasePage - Ürün silme butonuna tıklandı
-2025-11-11 22:33:19.473 [main] INFO  base.BasePage - Sepetin boş olduğu kontrol ediliyor...
-2025-11-11 22:33:39.530 [main] WARN  base.BasePage - Element bulunamadı veya görünür değil
-2025-11-11 22:33:39.547 [main] INFO  base.BasePage - Element görünürlük durumu: true
-2025-11-11 22:33:39.547 [main] INFO  base.BasePage - Sepet başarıyla boşaldı
-2025-11-11 22:33:39.547 [main] INFO  stepdefinitions.BeymenSteps - ======================================================================
-2025-11-11 22:33:39.547 [main] INFO  stepdefinitions.BeymenSteps - Test senaryosu tamamlandı
-2025-11-11 22:33:39.547 [main] INFO  stepdefinitions.BeymenSteps - ======================================================================
-2025-11-11 22:33:39.548 [main] INFO  utils.Driver - WebDriver kapatılıyor...
-2025-11-11 22:33:39.662 [main] INFO  utils.Driver - WebDriver başarıyla kapatıldı
+2025-11-12 16:58:15.430 [main] INFO  stepdefinitions.BeymenSteps - ======================================================================
+2025-11-12 16:58:15.431 [main] INFO  stepdefinitions.BeymenSteps - Test senaryosu başlıyor...
+2025-11-12 16:58:15.431 [main] INFO  stepdefinitions.BeymenSteps - ======================================================================
+2025-11-12 16:58:15.432 [main] INFO  utils.Driver - WebDriver başlatılıyor...
+2025-11-12 16:58:16.369 [main] INFO  utils.Driver - WebDriver başarıyla başlatıldı
+2025-11-12 16:58:16.382 [main] INFO  base.BasePage - Ana sayfaya gidiliyor: https://www.beymen.com/
+2025-11-12 16:58:17.731 [main] INFO  base.BasePage - Ana sayfa kontrol ediliyor...
+2025-11-12 16:58:37.784 [main] WARN  base.BasePage - Element bulunamadı veya görünür değil
+2025-11-12 16:58:37.784 [main] INFO  stepdefinitions.BeymenSteps - Ana sayfa başarıyla açıldı
+2025-11-12 16:58:37.849 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (45f7a838e1d01ad2ff9bf400b581cd08)] -> id: onetrust-reject-all-handler]
+2025-11-12 16:58:38.267 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (45f7a838e1d01ad2ff9bf400b581cd08)] -> id: genderManButton]
+2025-11-12 16:58:38.282 [main] INFO  utils.ExcelReader - Excel dosyasından veri okunuyor: Kolon=1, Satır=1
+2025-11-12 16:58:38.499 [main] INFO  utils.ExcelReader - Okunan değer: şort
+2025-11-12 16:58:38.499 [main] INFO  base.BasePage - Arama kutusuna kelime giriliyor: şort
+2025-11-12 16:58:38.568 [main] INFO  base.BasePage - Text girildi: şort
+2025-11-12 16:58:38.568 [main] INFO  base.BasePage - Arama kutusu temizleniyor...
+2025-11-12 16:58:38.632 [main] INFO  base.BasePage - Arama kutusu başarıyla temizlendi
+2025-11-12 16:58:38.633 [main] INFO  utils.ExcelReader - Excel dosyasından veri okunuyor: Kolon=2, Satır=1
+2025-11-12 16:58:38.642 [main] INFO  utils.ExcelReader - Okunan değer: gömlek
+2025-11-12 16:58:38.642 [main] INFO  base.BasePage - Arama kutusuna kelime giriliyor: gömlek
+2025-11-12 16:58:38.681 [main] INFO  base.BasePage - Text girildi: gömlek
+2025-11-12 16:58:38.681 [main] INFO  base.BasePage - Enter tuşuna basılıyor...
+2025-11-12 16:58:39.890 [main] INFO  base.BasePage - Rastgele ürün seçiliyor...
+2025-11-12 16:58:39.918 [main] INFO  base.BasePage - Toplam 190 ürün bulundu
+2025-11-12 16:58:39.928 [main] INFO  base.BasePage - Seçilen ürün indexi: 183
+2025-11-12 16:58:39.979 [main] INFO  base.BasePage - Elemente kaydırıldı
+2025-11-12 16:58:42.187 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (45f7a838e1d01ad2ff9bf400b581cd08)] -> xpath: (//div[@class='m-productImageList__item'])]
+2025-11-12 16:58:42.187 [main] INFO  base.BasePage - Rastgele ürün seçildi ve tıklandı
+2025-11-12 16:59:04.240 [main] INFO  base.BasePage - Çerez bildirimi bulunamadı veya zaten kabul edilmiş
+2025-11-12 16:59:04.240 [main] INFO  base.BasePage - Ürün adı alınıyor...
+2025-11-12 16:59:04.253 [main] INFO  base.BasePage - Text alındı: Urus Gri Dış Gömlek
+2025-11-12 16:59:04.253 [main] INFO  base.BasePage - Ürün fiyatı alınıyor...
+2025-11-12 16:59:04.261 [main] INFO  base.BasePage - Text alındı: 31.950 TL
+2025-11-12 16:59:04.262 [main] INFO  utils.FileWriter - Ürün bilgileri dosyaya yazılıyor...
+2025-11-12 16:59:04.263 [main] INFO  utils.FileWriter - Ürün bilgileri başarıyla yazıldı: test-output\product_info.txt
+2025-11-12 16:59:04.263 [main] INFO  utils.FileWriter - Ürün: Urus Gri Dış Gömlek - Fiyat: 31.950 TL
+2025-11-12 16:59:04.263 [main] INFO  base.BasePage - Mevcut olan ilk beden seçeneği aranıyor ve seçiliyor...
+2025-11-12 16:59:04.289 [main] INFO  base.BasePage - Ürün sepete ekleniyor...
+2025-11-12 16:59:04.297 [main] INFO  base.BasePage - Elemente kaydırıldı
+2025-11-12 16:59:04.836 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (45f7a838e1d01ad2ff9bf400b581cd08)] -> id: addBasket]
+2025-11-12 16:59:04.836 [main] INFO  base.BasePage - Sepete ekle butonuna tıklandı
+2025-11-12 16:59:04.836 [main] INFO  base.BasePage - Sepete gidiliyor...
+2025-11-12 16:59:25.625 [main] INFO  base.BasePage - Element tıklandı: Proxy element for: DefaultElementLocator 'By.xpath: //a[@title='Sepetim']'
+2025-11-12 16:59:25.625 [main] INFO  base.BasePage - Sepetteki ürün fiyatı alınıyor...
+2025-11-12 16:59:25.636 [main] INFO  base.BasePage - Text alındı: 31.950,00 TL
+2025-11-12 16:59:25.636 [main] INFO  base.BasePage - Sepetteki fiyat: 31.950,00 TL
+2025-11-12 16:59:25.637 [main] INFO  base.BasePage - Fiyatlar karşılaştırılıyor...
+2025-11-12 16:59:25.637 [main] INFO  base.BasePage - Ürün sayfası fiyatı: 31.950 TL
+2025-11-12 16:59:25.637 [main] INFO  base.BasePage - Sepet fiyatı: 31.950,00 TL
+2025-11-12 16:59:25.637 [main] INFO  base.BasePage - Fiyatlar başarıyla doğrulandı
+2025-11-12 16:59:25.637 [main] INFO  base.BasePage - Ürün adedi artırılıyor...
+2025-11-12 16:59:25.679 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (45f7a838e1d01ad2ff9bf400b581cd08)] -> id: quantitySelect0-key-0]
+2025-11-12 16:59:25.701 [main] INFO  base.BasePage - Element tıklandı: [[ChromeDriver: chrome on windows (45f7a838e1d01ad2ff9bf400b581cd08)] -> xpath: //option[@value='2']]
+2025-11-12 16:59:25.701 [main] INFO  base.BasePage - Ürün adedi 2 yapıldı
+2025-11-12 16:59:27.702 [main] INFO  base.BasePage - Ürün adedi doğrulanıyor...
+2025-11-12 16:59:27.737 [main] INFO  base.BasePage - Ürün adedi doğrulandı: 2
+2025-11-12 16:59:27.737 [main] INFO  base.BasePage - Ürün sepetten siliniyor...
+2025-11-12 16:59:27.745 [main] INFO  base.BasePage - Elemente kaydırıldı
+2025-11-12 16:59:31.130 [main] INFO  stepdefinitions.BeymenSteps - ======================================================================
+2025-11-12 16:59:31.130 [main] INFO  stepdefinitions.BeymenSteps - Test senaryosu tamamlandı
+2025-11-12 16:59:31.130 [main] INFO  stepdefinitions.BeymenSteps - ======================================================================
+2025-11-12 16:59:31.130 [main] INFO  utils.Driver - WebDriver kapatılıyor...
+2025-11-12 16:59:31.203 [main] INFO  utils.Driver - WebDriver başarıyla kapatıldı

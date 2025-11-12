@@ -10,7 +10,7 @@ import java.util.Random;
 
 public class SearchResultsPage extends BasePage {
 
-    @FindBy(xpath = "(//div[@class='m-productImageList__item'])[2]")
+    @FindBy(xpath = "(//div[@class='m-productImageList__item'])")
     private List<WebElement> productList;
 
     @FindBy(xpath = "//div[@class='m-productCard__desc']")

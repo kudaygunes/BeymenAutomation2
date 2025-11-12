@@ -1,13 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="Cucumber" time="147.462" tests="1" skipped="0" failures="0" errors="0">
-<testcase classname="Beymen Alışveriş Senaryosu" name="Ürün arama ve sepete ekleme" time="147.393">
+<testsuite name="Cucumber" time="76.062" tests="1" skipped="0" failures="1" errors="0">
+<testcase classname="Beymen Alışveriş Senaryosu" name="Ürün arama ve sepete ekleme" time="75.982">
+<failure type="org.openqa.selenium.NoSuchSessionException" message="invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=142.0.7444.135)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [45f7a838e1d01ad2ff9bf400b581cd08, findElement {using=xpath, value=//span[normalize-space()='Sil']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.61 (9884f628acbc..., userDataDir: C:\Users\Gunes\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62474}, goog:processID: 66572, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62474/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 45f7a838e1d01ad2ff9bf400b581cd08">
+<![CDATA[org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=142.0.7444.135)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [45f7a838e1d01ad2ff9bf400b581cd08, findElement {using=xpath, value=//span[normalize-space()='Sil']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.61 (9884f628acbc..., userDataDir: C:\Users\Gunes\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62474}, goog:processID: 66572, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62474/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 45f7a838e1d01ad2ff9bf400b581cd08
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:364)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:358)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy35.toString(Unknown Source)
+	at java.base/java.lang.String.valueOf(String.java:4530)
+	at base.BasePage.click(BasePage.java:37)
+	at pages.CartPage.removeProduct(CartPage.java:92)
+	at stepdefinitions.BeymenSteps.urun_sepetten_silinir(BeymenSteps.java:124)
+	at ✽.ürün sepetten silinir(file:///C:/Users/Gunes/Desktop/gunes_kuday_testinium_automation/BeymenAutomation2/src/test/resources/features/beymen_shopping.feature:21)
+]]>
+</failure>
 <system-out><![CDATA[
 Diyelim ki kullanıcı www.beymen.com sitesine gider..........................passed
 O zaman ana sayfanın açıldığı doğrulanır....................................passed
+Ve popuplar kapatılır.......................................................passed
 Ve arama kutucuğuna tıklanır................................................passed
 Ve arama kutucuğuna Excel'den "1" sutun "1" satırdaki kelime girilir........passed
 Ve arama kutucuğundaki metin silinir........................................passed
-Ve arama kutucuğuna Excel'den "2" sutun "1" satırdaki kelime girilir........passed
+Ve bu sefer arama kutucuğuna Excel'den "2" sutun "1" satırdaki kelime girilir.passed
 Ve klavyeden Enter tuşuna basılır...........................................passed
 Ve sergilenen ürünlerden rastgele bir ürün seçilir..........................passed
 Ve seçilen ürünün bilgileri dosyaya yazılır.................................passed
@@ -16,8 +59,8 @@ Ve ürün sepete eklenir......................................................pa
 O zaman ürün sayfasındaki fiyat ile sepetteki fiyat karşılaştırılır.........passed
 Ve ürün adedi 2 yapılır.....................................................passed
 O zaman ürün adedinin 2 olduğu doğrulanır...................................passed
-Ve ürün sepetten silinir....................................................passed
-O zaman sepetin boş olduğu doğrulanır.......................................passed
+Ve ürün sepetten silinir....................................................failed
+O zaman sepetin boş olduğu doğrulanır.......................................skipped
 ]]></system-out>
 </testcase>
 </testsuite>

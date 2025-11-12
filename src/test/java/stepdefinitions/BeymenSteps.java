@@ -52,9 +52,14 @@ public class BeymenSteps {
         logger.info("Ana sayfa başarıyla açıldı");
     }
 
+    @Ve("popuplar kapatılır")
+    public void popuplarKapatılır() {
+        homePage.closePopUps();
+    }
+
     @Ve("arama kutucuğuna tıklanır")
     public void aramaKutucuğunaTıklanır() {
-        homePage.closePopUps();
+        homePage.clickSearchBox();
     }
 
     @Ve("arama kutucuğuna Excel'den {string} sutun {string} satırdaki kelime girilir")
@@ -66,6 +71,11 @@ public class BeymenSteps {
     @Ve("arama kutucuğundaki metin silinir")
     public void arama_kutucugundaki_metin_silinir() {
         homePage.clearSearchBox();
+    }
+
+    @Ve("arama kutucuğuna tekrar tıklanır")
+    public void aramaKutucuğunaTekrarTıklanır() {
+        homePage.clickSearchBoxAgain();
     }
 
     @Ve("klavyeden Enter tuşuna basılır")
@@ -121,6 +131,12 @@ public class BeymenSteps {
 
     @Ve("ürünün bedeni seçilir")
     public void ürününBedeniSeçilir() {
-        productDetailPage.selectSize();
+        productDetailPage.selectAnyAvailableSize();
+    }
+
+    @Ve("bu sefer arama kutucuğuna Excel'den {string} sutun {string} satırdaki kelime girilir")
+    public void buSeferAramaKutucuğunaExcelDenSutunSatırdakiKelimeGirilir(String column, String row) {
+        String keyword = ExcelReader.getCellValue(Integer.parseInt(column), Integer.parseInt(row));
+        homePage.enterSearchKeywordAgain(keyword);
     }
 }

@@ -1,9 +1,13 @@
 package pages;
 
 import base.BasePage;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+
+import java.util.Arrays;
+import java.util.List;
 
 public class ProductDetailPage extends BasePage {
 
@@ -13,12 +17,9 @@ public class ProductDetailPage extends BasePage {
     @FindBy(id = "priceNew")
     private WebElement productPrice;
 
-    @FindBy(xpath = "//span[normalize-space()='L']")
-    private WebElement size;
-    /*
-    @FindBy(xpath = "//span[@class='m-price__new']")
-    private WebElement productPrice;
-    */
+    @FindBy(css = "#sizes .m-variation__item:not(.-disabled)")
+    private List<WebElement> availableSizeOptions;
+
     @FindBy(id = "addBasket")
     private WebElement addToCartButton;
 
@@ -41,9 +42,19 @@ public class ProductDetailPage extends BasePage {
         super(driver);
     }
 
+    /*
     public void selectSize(){
         click(size);
     }
+     */
+
+    public void selectAnyAvailableSize() {
+        logger.info("Mevcut olan ilk beden seçeneği aranıyor ve seçiliyor...");
+        WebElement firstAvailableSize = availableSizeOptions.get(0);
+        String selectedSizeText = firstAvailableSize.getText();
+        clickWithJS(firstAvailableSize);
+    }
+
     public void acceptCookiesIfPresent() {
         try {
             if (cookieAcceptButton.isDisplayed()) {
@@ -71,28 +82,16 @@ public class ProductDetailPage extends BasePage {
     public void addToCart() {
         logger.info("Ürün sepete ekleniyor...");
 
-        // Beden seç
-        try {
-            scrollToElement(sizeDropdown);
-            click(sizeDropdown);
-            sleep(500);
-            click(firstAvailableSize);
-            logger.info("Beden seçildi");
-            sleep(1000);
-        } catch (Exception e) {
-            logger.warn("Beden seçimi atlandı: " + e.getMessage());
-        }
-
         scrollToElement(addToCartButton);
         click(addToCartButton);
         logger.info("Sepete ekle butonuna tıklandı");
-        sleep(3000);
+        //sleep(3000);
     }
 
     public void goToCart() {
         logger.info("Sepete gidiliyor...");
         click(cartIcon);
-        sleep(2000);
+        //sleep(2000);
     }
 
     public String getSavedProductName() {
